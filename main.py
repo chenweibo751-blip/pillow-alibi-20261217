@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""The pillow's alibi: it merely honoured a whispered contract."""
+"""The pillow's alibi: it merely honoured a whispered contract.
+
+Revision: the drool-signed contract and the twice-honoured clause
+land the escalation in one breath, so the line stays dry.
+"""
 
 import os
 from pathlib import Path
